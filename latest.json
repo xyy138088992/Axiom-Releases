@@ -1,42 +1,42 @@
 {
-    "version":  "1.0.16",
-    "url":  "https://axiom.rest/download/Axiom-AI-Setup.exe",
-    "fallbackUrl":  "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-Setup.exe",
-    "sha256":  "f19a69759280131ebd4907b5fa27c5aefd045657321887fa7bf788a7d79978bd",
-    "size":  126568932,
-    "notes":  "新增：桌面控制台与 Office / WPS 六端侧边栏上线分步新手引导，覆盖账号注册激活、四大模型渠道配置、模型市场、全局规则与侧边栏核心用法，支持按段跳过与随时重看。\n新增：个人信息登录与注册新增本机加密记住账密，退出后可直接复登或一键清除已存账密；账号页新增本机设备码一键复制。\n优化：登录后优先展示并自动激活正式授权，优化自定义 OpenAI 渠道连通测试兼容性，并完成桌面端安全与稳定性加固。\n修复：修复模型管理切换渠道分类时上一个编辑面板跟随串页的问题，以及账号注销或密钥删除后设备无法重新激活试用的异常。",
-    "publishedAt":  "2026-12-22T15:18:50Z",
-    "platforms":  {
-                      "windows":  {
-                                      "version":  "1.0.16",
-                                      "fileName":  "Axiom-AI-Setup.exe",
-                                      "url":  "https://axiom.rest/download/Axiom-AI-Setup.exe",
-                                      "fallbackUrl":  "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-Setup.exe",
-                                      "sha256":  "f19a69759280131ebd4907b5fa27c5aefd045657321887fa7bf788a7d79978bd",
-                                      "size":  126568932,
-                                      "available":  true
-                                  },
-                      "macosArm64":  {
-                                         "version":  "1.0.16",
-                                         "arch":  "arm64",
-                                         "fileName":  "Axiom-AI-macOS-arm64.dmg",
-                                         "url":  "https://axiom.rest/download/Axiom-AI-macOS-arm64.dmg",
-                                         "fallbackUrl":  "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-macOS-arm64.dmg",
-                                         "sha256":  "6e6b40ddb5ff11ecd602522f81436f7f41fc1abfed0e31f8270ef6185a3a2df3",
-                                         "size":  94147976,
-                                         "available":  true,
-                                         "publishedAt":  "2026-12-23T14:03:17.108Z"
-                                     },
-                      "macosX64":  {
-                                       "version":  "1.0.16",
-                                       "arch":  "x64",
-                                       "fileName":  "Axiom-AI-macOS-x64.dmg",
-                                       "url":  "https://axiom.rest/download/Axiom-AI-macOS-x64.dmg",
-                                       "fallbackUrl":  "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-macOS-x64.dmg",
-                                       "sha256":  "86faf1a26de4bd16d298d4a45cff6d22e8788d8f099326f01dd20653c5b1d6d5",
-                                       "size":  83395348,
-                                       "available":  true,
-                                       "publishedAt":  "2026-12-23T14:08:21.515Z"
-                                   }
-                  }
+  "version": "1.0.17",
+  "url": "https://axiom.rest/download/Axiom-AI-Setup.exe",
+  "fallbackUrl": "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-Setup.exe",
+  "sha256": "84324faf71bffb3e538c11251fd55df879c0306c3e773fe8ff775afb56804b69",
+  "size": 126570088,
+  "notes": "新增：官网下载中心与首页教程同步上架官方通用工作规则（AXIOM.md），支持一键下载、在线预览与 Windows / macOS 双端启用指南。\n优化：优化 Office / WPS 六端侧边栏中执行模型与长文本任务行的排版换行，说明文字通栏铺满右缘，不再受右侧模型名称挤压在中段提前折行，悬停模型标签可查看完整名称。\n优化：macOS 本地控制中心升级至与 Windows 对齐的 7 栏完整体验与分步新手引导，并加固官网下载通道与版本检测稳定性。\n修复：修复 macOS 应用在只读挂载状态下启动异常的问题，以及版本清单更新时双端信息同步覆盖的隐患。",
+  "publishedAt": "2026-12-26T15:42:42Z",
+  "platforms": {
+    "windows": {
+      "version": "1.0.17",
+      "fileName": "Axiom-AI-Setup.exe",
+      "url": "https://axiom.rest/download/Axiom-AI-Setup.exe",
+      "fallbackUrl": "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-Setup.exe",
+      "sha256": "84324faf71bffb3e538c11251fd55df879c0306c3e773fe8ff775afb56804b69",
+      "size": 126570088,
+      "available": true
+    },
+    "macosArm64": {
+      "version": "1.0.17",
+      "arch": "arm64",
+      "fileName": "Axiom-AI-macOS-arm64.dmg",
+      "url": "https://axiom.rest/download/Axiom-AI-macOS-arm64.dmg",
+      "fallbackUrl": "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-macOS-arm64.dmg",
+      "sha256": "103e53f1afacde2faae917806ad36a84dcad194576aedbec699eb3244340ebf3",
+      "size": 93104792,
+      "available": true,
+      "publishedAt": "2026-12-26T15:14:14.130Z"
+    },
+    "macosX64": {
+      "version": "1.0.17",
+      "arch": "x64",
+      "fileName": "Axiom-AI-macOS-x64.dmg",
+      "url": "https://axiom.rest/download/Axiom-AI-macOS-x64.dmg",
+      "fallbackUrl": "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-macOS-x64.dmg",
+      "sha256": "e602a9eb0a650c443e0c4e319d4e615225820755770927ddf4bad7277899e9cd",
+      "size": 83471022,
+      "available": true,
+      "publishedAt": "2026-12-26T15:17:19.474Z"
+    }
+  }
 }

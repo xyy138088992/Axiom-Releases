@@ -1,19 +1,19 @@
 {
-    "version":  "1.0.18",
+    "version":  "1.0.19",
     "url":  "https://axiom.rest/download/Axiom-AI-Setup.exe",
     "fallbackUrl":  "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-Setup.exe",
-    "sha256":  "56baf25c020de0565491ee73e1fba3ee9bdfbcedfb3ecc13dc09ca2160a0d57a",
-    "size":  126589244,
-    "notes":  "新增：Windows 与 macOS 聚合控制台全面升级为「分视图按需引导」，点击右上角「? 本页引导」仅播放当前视图与当前模型渠道的专属教程，切页自动收起旧页引导。\n优化：模型管理「全部」页完整覆盖四大渠道逐项教程（明确提示四选一即可并支持按段跳过），切入单个渠道页签则独立呈现该渠道零精简的完整表单步骤。\n优化：首次安装自动起步引导聚焦注册激活、模型起步与办公验收主线，并补全个人信息、模型市场、全局规则、授权离线、运行概览与系统设置的全部操作细节及防呆提示。\n修复：同步升级线上授权与管理后台服务，彻底生效账号注销清理设备试用锁及按设备码一键重置能力。",
-    "publishedAt":  "2026-12-27T13:49:01Z",
+    "sha256":  "b0bdfa68b57d6bc320b91c8a3500ef12fcfa2908817b2260848e481c76addc99",
+    "size":  126587409,
+    "notes":  "新增：六端侧边栏统一提供 6 档思考强度（关闭 / 低 / 中 / 高 / 超高 / Ultra），切换不同模型时自动保留当前思考档位，由侧边栏统一控制（Axiom 帮帮独立思考强度控制完整保留）。\n新增：侧边栏自动记忆上次关闭前的对话模式与思考强度（按文件优先、全局兜底），重新打开工作簿或文档时自动还原上次选择，恢复免确认编辑不再重复弹窗。\n优化：六端历史对话全面打通，不再按工作簿或文档隔离，打开历史记录直接查看并一键恢复全部会话，启动时自动加载上次对话。\n优化：Windows 与 macOS 桌面控制台模型管理「全部」页签改为仅展示已添加渠道，同步精简模型编辑表单与对应新手引导步骤，界面更清爽。",
+    "publishedAt":  "2026-12-30T13:12:36Z",
     "platforms":  {
                       "windows":  {
-                                      "version":  "1.0.18",
+                                      "version":  "1.0.19",
                                       "fileName":  "Axiom-AI-Setup.exe",
                                       "url":  "https://axiom.rest/download/Axiom-AI-Setup.exe",
                                       "fallbackUrl":  "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-Setup.exe",
-                                      "sha256":  "56baf25c020de0565491ee73e1fba3ee9bdfbcedfb3ecc13dc09ca2160a0d57a",
-                                      "size":  126589244,
+                                      "sha256":  "b0bdfa68b57d6bc320b91c8a3500ef12fcfa2908817b2260848e481c76addc99",
+                                      "size":  126587409,
                                       "available":  true
                                   },
                       "macosArm64":  {

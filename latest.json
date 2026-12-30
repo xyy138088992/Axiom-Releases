@@ -17,22 +17,26 @@
                                       "available":  true
                                   },
                       "macosArm64":  {
-                                         "version":  "1.0.18",
+                                         "version":  "1.0.19",
+                                         "arch":  "arm64",
                                          "fileName":  "Axiom-AI-macOS-arm64.dmg",
                                          "url":  "https://axiom.rest/download/Axiom-AI-macOS-arm64.dmg",
                                          "fallbackUrl":  "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-macOS-arm64.dmg",
-                                         "sha256":  "dc730269dd988d3339ed21a21c14aa30a1ed3a054e08b365720e39d58cb3d872",
-                                         "size":  93103275,
-                                         "available":  true
+                                         "sha256":  "8cb530ec3d195ec4ae78f05517fa5a6828788791480038301b3fc3c36b6de8dc",
+                                         "size":  93103591,
+                                         "available":  true,
+                                         "publishedAt":  "2026-12-30T13:22:58.822Z"
                                      },
                       "macosX64":  {
-                                       "version":  "1.0.18",
+                                       "version":  "1.0.19",
+                                       "arch":  "x64",
                                        "fileName":  "Axiom-AI-macOS-x64.dmg",
                                        "url":  "https://axiom.rest/download/Axiom-AI-macOS-x64.dmg",
                                        "fallbackUrl":  "https://github.com/xyy138088992/Axiom-Releases/releases/latest/download/Axiom-AI-macOS-x64.dmg",
-                                       "sha256":  "86e9f6401f5f2a5a4fb9ebceff91283c54e5a7ea70eaac9b8a5616a9e24f924c",
-                                       "size":  82485458,
-                                       "available":  true
+                                       "sha256":  "0a352dcb155cb672a6ee15976bc5e6d7188437bec9b2648bc4f9f3ff20b921bb",
+                                       "size":  83416717,
+                                       "available":  true,
+                                       "publishedAt":  "2026-12-30T13:25:12.652Z"
                                    }
                   }
 }
